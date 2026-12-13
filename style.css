@@ -138,6 +138,7 @@ section > h2:first-child {
   color: var(--on-accent);
   font-size: 15px;
   font-weight: 600;
+  text-decoration: none;
 }
 
 .features {
