@@ -117,17 +117,17 @@ LANDING = {
         "lead": "Yapacağın işi seç; doğru düğümü, neden o olduğunu ve nasıl atıldığını adım adım gör. İnternet gerekmez, hesap ve reklam yok.",
         "browse": "40 düğüme göz at",
         "feats": [
-            ("30 durum", "Ne Yapmalıyım?", "“Usturmaça asacağım” yaz ya da teknede sık karşılaşılan 30 durumdan birine dokun; doğru düğüm ve nedeni karşına çıksın."),
-            ("9 iş", "Adım adım işler", "İskeleye yanaşmaktan fırtınaya hazırlığa dokuz iş, üstten hareketli şemalarla. İzle'ye bas, adımlar kendiliğinden ilerlesin."),
+            ("32 durum", "Ne Yapmalıyım?", "“Usturmaça asacağım” yaz ya da teknede sık karşılaşılan 32 durumdan birine dokun; doğru düğüm ve nedeni karşına çıksın."),
+            ("11 iş", "Adım adım işler", "İskeleye yanaşmaktan fırtınaya hazırlığa on bir iş, üstten hareketli şemalarla. İzle'ye bas, adımlar kendiliğinden ilerlesin."),
             ("40 düğüm", "Her düğüm adım adım", "Adıma atla, yarı hızda izle, sıkma anına geç. Solak modu animasyonları aynalar."),
             ("Gece", "Gece vardiyası", "Kırmızı ışıkta büyük video ve büyük düğmeler; gece görüşün bozulmaz."),
-            ("Pratik", "Pratik ve aralıklı tekrar", "Tanı, Sırala ve Durum modları. Öğrendiğin düğümler 1, 3, 7, 14 ve 30 gün sonra yeniden sorulur."),
+            ("Pratik", "Pratik ve aralıklı tekrar", "Tanı, Sırala ve Durum modları, kurs ve sınav listeleri. Öğrendiğin düğümler 1, 3, 7, 14 ve 30 gün sonra yeniden sorulur."),
             ("Çevrimdışı", "İnternet gerekmez", "Her şey uygulamanın içinde: koyda, açıkta, sinyalin olmadığı her yerde çalışır."),
         ],
         "jobs_h": "Adım adım işler",
-        "jobs": ["İskeleye yanaşık bağlanmak", "Kıçtan kara bağlanmak", "Şamandıraya bağlanmak", "Demir atmak",
-                 "Koyda karaya halat vermek", "Camadan vurmak", "Fırtınaya hazırlanmak", "Yedeğe almak",
-                 "Denize adam düştü"],
+        "jobs": ["İskeleye yanaşık bağlanmak", "İskeleden ayrılmak", "Kıçtan kara bağlanmak", "Şamandıraya bağlanmak",
+                 "Demir atmak", "Koyda karaya halat vermek", "Camadan vurmak", "Fırtınaya hazırlanmak",
+                 "Kıçtan yedeğe almak", "Yandan yedeğe almak", "Denize adam düştü"],
         "knots_h": "En çok kullanılan düğümler",
         "knots_lead": "Uygulamada ücretsiz olan sekiz düğüm; hepsi adım adım.",
         "all": "Bütün düğümler (40)",
@@ -139,16 +139,16 @@ LANDING = {
         "lead": "Pick the job and see the right knot, why it's the right one and how to tie it, step by step. Works offline, with no account and no ads.",
         "browse": "Browse 40 knots",
         "feats": [
-            ("30 situations", "What Do I Need?", "Type “hang a fender” or tap one of 30 everyday situations on board to get the right knot, and why."),
-            ("9 jobs", "Step-by-step jobs", "Nine jobs from docking to storm prep, with moving diagrams from above. Tap Play and the steps advance on their own."),
+            ("32 situations", "What Do I Need?", "Type “hang a fender” or tap one of 32 everyday situations on board to get the right knot, and why."),
+            ("11 jobs", "Step-by-step jobs", "Eleven jobs from docking to storm prep, with moving diagrams from above. Tap Play and the steps advance on their own."),
             ("40 knots", "Every knot, step by step", "Jump to a step, watch at half speed or skip to the tightening. Left-handed mode mirrors the animations."),
             ("Night", "Night watch", "A big video and big buttons in red light, so you keep your night vision."),
-            ("Practice", "Practice and spaced review", "Identify, Order and Situation modes. Knots you learn come back after 1, 3, 7, 14 and 30 days."),
+            ("Practice", "Practice and spaced review", "Identify, Order and Situation modes, and course and exam lists. Knots you learn come back after 1, 3, 7, 14 and 30 days."),
             ("Offline", "Works offline", "Everything is inside the app, so it works at anchor, offshore and anywhere without signal."),
         ],
         "jobs_h": "Step-by-step jobs",
-        "jobs": ["Mooring alongside", "Mooring stern-to", "Picking up a mooring buoy", "Anchoring",
-                 "Taking a line ashore", "Reefing a sail", "Preparing for a storm", "Taking a boat in tow",
+        "jobs": ["Mooring alongside", "Leaving a berth", "Mooring stern-to", "Picking up a mooring buoy", "Anchoring",
+                 "Taking a line ashore", "Reefing a sail", "Preparing for a storm", "Towing astern", "Towing alongside",
                  "Man overboard"],
         "knots_h": "The knots used most",
         "knots_lead": "The eight knots that are free in the app, each step by step.",
@@ -548,8 +548,8 @@ class Site:
   <a class="more" href="{t['hub']}">{e(x['all'])} →</a>
 </section>""")
         title = "Düğüm · Knots — teknede düğüm rehberi / a knot guide for the boat"
-        desc = ("Teknede hangi iş için hangi düğüm? 40 düğüm, 30 durum ve 9 iş adım adım; internet gerekmez. "
-                "· Which knot for which job on board? 40 knots, 30 situations and 9 jobs, step by step. Works offline.")
+        desc = ("Teknede hangi iş için hangi düğüm? 40 düğüm, 32 durum ve 11 iş adım adım; internet gerekmez. "
+                "· Which knot for which job on board? 40 knots, 32 situations and 11 jobs, step by step. Works offline.")
         page = self.head("tr", title, desc, "", None, "media/bowline/poster.jpg")
         page += f"""
 <header class="wrap top">
